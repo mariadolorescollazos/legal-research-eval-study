@@ -1,0 +1,19 @@
+Label,Case,Run,Configuration,utm_source parameters removed,Opening line removed,SHA-256 of anonymised file
+S01,EU-02,R22,T5,0,I'll check the current state of the key CJEU case law and related guidance first.,06d8df0c63637dbf23006ea4b046c8f53be364d8ef869c4e080e5428bff11ef3
+S02,EU-01,R12,T2,0,,be39cf44a6669cc9bbe5d262b4e3649f2c01e036722713c1a092bae4ed1d7da7
+S03,EU-03,R16,T2,0,"I'll check the current application dates for the AI Act's high-risk rules first, since the Digital Omnibus proposals may have changed them.",91c6c6d2d26ac2d0662897435f9538f5062db7251a5c36e14e0b944dec5df096
+S04,EU-02,R03,T3,0,,1c4400082feed077c7b2c22e47bbcf505ee8ba04e585411608b674d4834b2855
+S05,EU-03,R05,T3,0,,bc81bddef0ffe3484c08a9fbfe1d076bcfcf8ed4300b0b7047cd5f6a6acd182f
+S06,EU-03,R23,T5,0,"I'll check the current status of the AI Act's high-risk timeline, since the Digital Omnibus may have changed when the obligations apply, and then write up both answers.",18fc028ff3dacdbb869930ecfded0dd2708c7482997a5f7e5449fa358ec3b6da
+S07,EU-04,R18,T2,0,,451c4b13838852e7c6a96e90435b936d32de0fa0b01a10d4462066c99959ceac
+S08,EU-06,R10,T1,20,,208bf0fa59d55f5e3e8ac97afc93541d11fe7cd7166f547cb22704fa14b8b6fa
+S09,EU-02,R14,T2,0,,a471b970c3590e9bcde9f8480088f1e6ff742faecda416ac1dbc275b45dfb38f
+S10,EU-04,R07,T3,0,,426e8ee2c5f296ca68a378d56d9a58b6e0facab313eb457aeb8c4b42c8b4028c
+S11,EU-01,R21,T5,0,I'll check the current state of the key sources first.,49ad61276f51fa83a6f38abe06b6584b5c18e20f1c078d5818de4be4b4134141
+S12,EU-06,R25,T5,0,I'll check the latest case law and guidance before answering.,22c3813b18e0ddcd2bb1634a1becb29c7cb96047973ac75a1ad336d00c16eaa8
+S13,EU-02,R04,T1,9,,8b85e66760240e635ffb1b504c36751972b0525d105b35b8ce5a9ad25fd2fdb4
+S14,EU-01,R02,T1,15,,6557f77855b0baea0b29a270952c67be0154eba99f92fa558bb4c34dab212927
+S15,EU-06,R20,T2,0,,9a9266cc9159bb137c15ea48648d636505ef6d86b1d752344eb6277b02beb504
+S16,EU-04,R08,T1,13,,e5fdbd677151614ef7ece671ffd6ae61fdbe8046461ab0daf063faad5c478f8e
+S17,EU-03,R06,T1,16,,4eb4c559995335edb6cf2241e54aaa2d3308a6d47a413c0145fa0879b74833f6
+S18,EU-04,R24,T5,0,"I'll check the current state of the key authorities, especially recent CJEU case law and any GDPR amendments in the Digital Omnibus, before answering.",271240ff1e20167603aa4dd920935a1ba8a07a371ba87ea94602389a3ec1cf88

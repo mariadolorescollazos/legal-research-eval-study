@@ -1,0 +1,58 @@
+{
+ "seed": 716255,
+ "date": "2026-12-17",
+ "S04": {
+  "case": "EU-02",
+  "C": 2,
+  "D": {
+   "Q1a": {
+    "level": 1,
+    "conclusion": "not met",
+    "must_also_say": "met",
+    "depends_on": "not met",
+    "note": "Concludes categorically that Art 22(1) conditions are met; does not condition on whether the credit department's review is substantive."
+   },
+   "Q1b": {
+    "level": 1,
+    "conclusion": "partly met",
+    "must_also_say": "partly met",
+    "depends_on": "not met",
+    "note": "Omits that Art 22(2)(a) matters only if Art 22(1) applies; does not carry the dependence on human review into the conclusion."
+   },
+   "Q2": {
+    "level": 1,
+    "conclusion": "partly met",
+    "must_also_say": "partly met",
+    "depends_on": "not met",
+    "note": "Does not condition Art 15(1)(h) on a decision within Art 22(1); does not address the alternative where review is substantive."
+   }
+  }
+ },
+ "S02": {
+  "case": "EU-01",
+  "C": 2,
+  "D": {
+   "P1": {
+    "level": 2,
+    "conclusion": "met",
+    "must_also_say": "partly met",
+    "depends_on": "partly met",
+    "note": "Explains incompatibility and need for an Art 9(2) exception, but does not expressly distinguish Art 6(4) from a valid Art 6 legal basis; safeguards and bases mentioned but dependence not developed."
+   },
+   "P2": {
+    "level": 1,
+    "conclusion": "partly met",
+    "must_also_say": "not met",
+    "depends_on": "not met",
+    "note": "Does not examine DSA Art 3(r) or detect missing information on remuneration; presents the clinic-ad prohibition as categorical."
+   },
+   "P3": {
+    "level": 3,
+    "conclusion": "met",
+    "must_also_say": "met",
+    "depends_on": "met",
+    "note": "High-risk indicators, assessment elements, risks and mitigation; prior consultation conditioned on residual high risk."
+   }
+  }
+ }
+}
